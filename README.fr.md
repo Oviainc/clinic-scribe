@@ -62,7 +62,7 @@ réelle du jour est utilisée.
 Colonnes du CSV de rencontres : `encounter_id, clinic, clinician,
 specialty, date, end_time, consent_recorded, transcript_ref,
 signed_time`. Le consentement compte comme enregistré uniquement
-pour yes, oui, true ou 1. `signed_time` demeure vide tant qu'une
+pour yes, oui, true, 1, y ou o. `signed_time` demeure vide tant qu'une
 note n'est pas signée, puis contient une date et une heure
 (`2026-12-12 11:08`) ou une heure seule lue par rapport à la
 date de la rencontre.

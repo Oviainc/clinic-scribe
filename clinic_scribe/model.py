@@ -94,12 +94,6 @@ class TemplatePack:
     sections: list[PackSection] = field(default_factory=list)
     companions: list[str] = field(default_factory=list)
 
-    def section(self, key: str) -> PackSection | None:
-        for section in self.sections:
-            if section.key == key:
-                return section
-        return None
-
 
 def _pack_field(raw: dict) -> PackField:
     return PackField(

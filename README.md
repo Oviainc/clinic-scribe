@@ -54,8 +54,8 @@ staging; without it, the real current date is used.
 
 Encounters CSV columns: `encounter_id, clinic, clinician,
 specialty, date, end_time, consent_recorded, transcript_ref,
-signed_time`. Consent reads as recorded only for yes, oui, true
-or 1. `signed_time` stays blank while a note is unsigned, then
+signed_time`. Consent reads as recorded only for yes, oui, true,
+1, y or o. `signed_time` stays blank while a note is unsigned, then
 holds a datetime (`2026-12-12 11:08`) or a bare time read against
 the encounter date.
 

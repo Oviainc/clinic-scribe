@@ -16,7 +16,7 @@ import re
 from datetime import date
 from pathlib import Path
 
-from .analyze import ClinicReport, Draft, Outcome
+from .analyze import ClinicReport, Draft
 from .model import TemplatePack
 
 

@@ -64,7 +64,7 @@ ella, se usa la fecha real actual.
 Columnas del CSV de encuentros: `encounter_id, clinic, clinician,
 specialty, date, end_time, consent_recorded, transcript_ref,
 signed_time`. El consentimiento cuenta como registrado solo
-para yes, oui, true o 1. `signed_time` permanece en blanco
+para yes, oui, true, 1, y u o. `signed_time` permanece en blanco
 mientras una nota no esté firmada, y luego contiene una fecha
 y hora (`2026-12-12 11:08`) o una hora sola leída en relación
 con la fecha del encuentro.
