@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0f2e2a"/>
+  <polyline points="848,150 906,150 932,96 966,204 992,150 1144,150" fill="none" stroke="#6fe3b4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="848" y="78" width="296" height="7" rx="3.5" fill="#ffffff" opacity="0.28"/>
+  <rect x="848" y="222" width="296" height="7" rx="3.5" fill="#ffffff" opacity="0.28"/>
+  <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#ffffff" letter-spacing="6">CLINIC SCRIBE</text>
+  <text x="64" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#6fe3b4">Rencontre Notée sur Place: the on-premise clinical scribe</text>
+  <text x="64" y="252" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.65">Ovia Inc</text>
+</svg>

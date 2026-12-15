@@ -1,0 +1,8 @@
+encounter_id,clinic,clinician,specialty,date,end_time,consent_recorded,transcript_ref,signed_time
+ENC-001,Clinique Boréale Santé,Dr Amélie Roy,general medicine,2026-12-12,10:30,yes,enc-001.txt,2026-12-12 11:08
+ENC-002,Clinique Boréale Santé,Dr Amélie Roy,general medicine,2026-12-12,14:00,yes,enc-002.txt,
+ENC-003,Clinique Boréale Santé,Dr Marc Aubry,general medicine,2026-12-13,09:00,no,enc-003.txt,
+ENC-004,Clinique Boréale Santé,Dr Marc Aubry,general medicine,2026-12-11,09:15,yes,enc-004.txt,2026-12-13 09:05
+ENC-005,Clinique Boréale Santé,Dr Amélie Roy,general medicine,2026-12-10,16:00,yes,enc-005.txt,
+ENC-006,Centre Physio Boréal,Sofia Lemieux,physiotherapy,2026-12-13,11:00,yes,enc-006.txt,2026-12-13 11:25
+ENC-007,Clinique Boréale Santé,Dr Marc Aubry,general medicine,2026-12-13,12:30,yes,enc-007.txt,
